@@ -1,6 +1,6 @@
 ## Setting up a Keras environment with Python 3.4 on Windows
 1. Install TMD Gcc (http://tdm-gcc.tdragon.net/)
-2. Install Anaconda 3 (x64)
+2. Install Anaconda 3 (32 bit)
 3. Open the Anaconda Command Prompt (from Windows Start Menu) as an Admin
 4. Run `conda update conda`
 5. Run `conda update --all`
